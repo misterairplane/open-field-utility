@@ -1,0 +1,89 @@
+{
+  "about": "utility: gain, pan, width and bass mono, after Ableton's Utility, for any sound, the master or a wagon of fx train, with a page showing the stereo field of its output and a gain meter. Knob clicks return the pan to the centre, switch bass mono, step the width through 0, 100 and 200 % and return the gain to 0 dB; shift turns in fine steps. Needs base 65.",
+  "name": "utility",
+  "version": 8,
+  "interface": 1,
+  "build": "build_utility",
+  "sources": [
+    "utility/utility.cpp",
+    "utility/utility_card.s",
+    "utility/utility_pictures.s"
+  ],
+  "works_with": [],
+  "serves": [],
+  "exports": [],
+  "pictures": [
+    {
+      "name": "utility-page.svg",
+      "file": "utility/utility.svg.make"
+    }
+  ],
+  "card": {
+    "level": 10,
+    "frame": "utility_frame",
+    "pick": null,
+    "pictures": true,
+    "input": "utility_input",
+    "folders": [],
+    "asks": [
+      {
+        "kind": "effect",
+        "name": "utility",
+        "rides": "terminal",
+        "mono": false,
+        "tails": false,
+        "wagons": true,
+        "cycles": 24000,
+        "state_bytes": 64,
+        "state_align": 4,
+        "process": "utility_process",
+        "reset": null,
+        "shown": "utility_shown",
+        "params": [
+          {
+            "name": "pan",
+            "low": 0,
+            "high": 32767,
+            "start": 16368
+          },
+          {
+            "name": "bass freq",
+            "low": 0,
+            "high": 32767,
+            "start": 5061
+          },
+          {
+            "name": "width",
+            "low": 0,
+            "high": 32767,
+            "start": 16376
+          },
+          {
+            "name": "gain",
+            "low": 0,
+            "high": 32767,
+            "start": 21830
+          }
+        ],
+        "more": [
+          {
+            "name": "bass mono",
+            "low": 0,
+            "high": 1,
+            "start": 0
+          },
+          {
+            "name": "dc",
+            "low": 0,
+            "high": 1,
+            "start": 0
+          }
+        ]
+      }
+    ]
+  },
+  "marks": [],
+  "named": true,
+  "sum": true,
+  "path": null
+}

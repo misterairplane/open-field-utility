@@ -1,0 +1,6 @@
+out/
+.DS_Store
+# local tools and scratch: the MIDI push helper (it points into a local open-field checkout) and the picture drafts
+tools/door/
+media/thumb-*
+media/utility-thumb*

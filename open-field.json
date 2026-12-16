@@ -1,0 +1,8 @@
+{
+ "about": "The open-field commit utility is built against: its tools, linker scripts, card header and the OS 1.7.3 profile.",
+ "repository": "https://github.com/LaP0573/open-field",
+ "commit": "ca98a81360533b1fdefd6e284533b54beca3bd7b",
+ "headers": [
+  "module/build_r6e_card.h"
+ ]
+}

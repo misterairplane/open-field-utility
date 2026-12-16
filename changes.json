@@ -1,0 +1,22 @@
+{
+  "changes": [
+    {
+      "version": 8,
+      "date": "2026-12-15",
+      "items": [
+        "Gain, pan and width glide to a new value over about a quarter of a second instead of jumping, so turning them no longer zippers.",
+        "No more loud burst when you scroll onto utility in the effect list while a sound plays.",
+        "Switched off, the page shows an FX OFF notice.",
+        "Bass mono's figures and labels are dimmer while it is switched off."
+      ]
+    },
+    {
+      "version": 6,
+      "date": "2026-12-15",
+      "items": [
+        "Gain, pan, width and bass mono after Ableton's Utility, on any sound, the master or an fx train wagon.",
+        "A page with a radar-style picture of the stereo field and a gain meter."
+      ]
+    }
+  ]
+}
